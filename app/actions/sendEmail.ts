@@ -15,7 +15,7 @@ export async function sendEmail(formData: FormData) {
 
     try {
         const data = await resend.emails.send({
-            from: 'Cloude Accounting <onboarding@resend.dev>', // Free tier domain
+            from: 'AccountSyncSolutions <onboarding@resend.dev>', // Free tier domain
             to: ['delivered@resend.dev'], // Send to myself/verified email in free tier
             subject: `New Contact Form Submission from ${name}`,
             text: `Name: ${name}\nEmail: ${email}\nMessage: ${message}`,

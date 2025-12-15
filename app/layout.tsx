@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Cloude Accounting | Professional Accounting & Financial Services",
-    template: "%s | Cloude Accounting"
+    default: "AccountSyncSolutions | Professional Accounting & Financial Services",
+    template: "%s | AccountSyncSolutions"
   },
   description: "Expert accounting services for businesses and individuals. Tax preparation, bookkeeping, audits, and financial advisory. Located in Finance City.",
   keywords: ["Accounting", "Tax Preparation", "Bookkeeping", "CFO Services", "Financial Audit", "Finance City Accountant"],
@@ -26,21 +26,21 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://cloudeaccounting.com",
-    siteName: "Cloude Accounting",
-    title: "Cloude Accounting | Professional Accounting Services",
+    siteName: "AccountSyncSolutions",
+    title: "AccountSyncSolutions | Professional Accounting Services",
     description: "Expert accounting services for businesses and individuals.",
     images: [
       {
         url: "/hero.png",
         width: 1200,
         height: 630,
-        alt: "Cloude Accounting Team",
+        alt: "AccountSyncSolutions Team",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cloude Accounting",
+    title: "AccountSyncSolutions",
     description: "Expert accounting services for businesses and individuals.",
     images: ["/hero.png"],
   },

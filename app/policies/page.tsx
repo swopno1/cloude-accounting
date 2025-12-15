@@ -12,7 +12,7 @@ export default function PoliciesPage() {
                     <div>
                         <h2 className="text-2xl font-bold mb-4">Privacy Policy</h2>
                         <p className="text-muted-foreground">
-                            At Cloude Accounting, we take your privacy seriously. This Privacy Policy explains how we collect, use,
+                            At AccountSyncSolutions, we take your privacy seriously. This Privacy Policy explains how we collect, use,
                             and protect your personal information.
                         </p>
                         <h3 className="text-xl font-semibold mt-4 mb-2">Information We Collect</h3>
@@ -34,12 +34,12 @@ export default function PoliciesPage() {
                         </p>
                         <h3 className="text-xl font-semibold mt-4 mb-2">Services</h3>
                         <p className="text-muted-foreground">
-                            Cloude Accounting provides professional accounting and financial services. Specific terms of engagement
+                            AccountSyncSolutions provides professional accounting and financial services. Specific terms of engagement
                             will be outlined in a separate agreement for clients.
                         </p>
                         <h3 className="text-xl font-semibold mt-4 mb-2">Intellectual Property</h3>
                         <p className="text-muted-foreground">
-                            The content on this website, including text, graphics, and logos, is the property of Cloude Accounting
+                            The content on this website, including text, graphics, and logos, is the property of AccountSyncSolutions
                             and is protected by copyright laws.
                         </p>
                     </div>
