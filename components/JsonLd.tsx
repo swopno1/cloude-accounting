@@ -3,7 +3,7 @@ export default function JsonLd() {
     const jsonLd = {
         "@context": "https://schema.org",
         "@type": "AccountingService",
-        "name": "Cloude Accounting",
+        "name": "AccountSyncSolutions",
         "image": "https://cloudeaccounting.com/hero.png",
         "@id": "https://cloudeaccounting.com",
         "url": "https://cloudeaccounting.com",

@@ -1,37 +1,16 @@
 import PageHeader from "@/components/PageHeader";
-
-// Placeholder for team data. ideally would have images.
-const team = [
-  {
-    name: "Shibley Rezwan",
-    role: "Consultant @ AccountSync Solutions",
-    bio: "Shibley brings strategic expertise in accounting solutions and financial consulting.",
-    image: null,
-  },
-  {
-    name: "Md. Koranaj Akanda",
-    role: "Consultant @ AccountSync Solutions",
-    bio: "Md. Koranaj specializes in comprehensive accounting systems and financial management.",
-    image: "/Md Koranaj Akanda.jpeg",
-  },
-  {
-    name: "Bipu Hossain",
-    role: "Consultant @ AccountSync Solutions",
-    bio: "Bipu has extensive experience in accounting operations and client success.",
-    image: "/Bipu Hossain.jpeg",
-  },
-];
+import siteConfig from "@/lib/site.config.json";
 
 export default function TeamPage() {
   return (
     <div className="flex flex-col min-h-screen">
       <PageHeader
         title="Our Team"
-        description="Meet the experts behind Cloude Accounting."
+        description="Meet the experts behind AccountSyncSolutions."
       />
       <section className="container py-12 px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {team.map((member, index) => (
+          {siteConfig.team.map((member, index) => (
             <div
               key={index}
               className="flex flex-col items-center text-center p-6 border rounded-lg bg-card text-card-foreground shadow-sm"

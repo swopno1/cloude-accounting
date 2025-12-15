@@ -10,7 +10,7 @@ export default function AboutPage() {
             <section className="container py-12 px-4 md:px-6">
                 <div className="prose max-w-3xl mx-auto">
                     <p className="text-lg text-muted-foreground">
-                        Cloude Accounting was founded with a mission to simplify financial management for businesses of all sizes.
+                        AccountSyncSolutions was founded with a mission to simplify financial management for businesses of all sizes.
                         We believe that accurate accounting is the backbone of any successful enterprise.
                     </p>
                     <p className="mt-4 text-muted-foreground">
