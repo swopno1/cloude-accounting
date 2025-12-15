@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { sendEmail } from "@/app/actions/sendEmail"
+import { motion } from "framer-motion"
 
 export default function ContactForm() {
     const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -21,7 +22,12 @@ export default function ContactForm() {
     }
 
     return (
-        <div className="bg-card text-card-foreground p-6 rounded-lg border shadow-sm max-w-md mx-auto">
+        <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="bg-card text-card-foreground p-6 rounded-lg border shadow-sm max-w-md mx-auto"
+        >
             <h3 className="text-xl font-bold mb-4">Send us a message</h3>
             {status === 'success' ? (
                 <div className="text-green-600 bg-green-50 p-4 rounded-md">
@@ -49,6 +55,6 @@ export default function ContactForm() {
                     )}
                 </form>
             )}
-        </div>
+        </motion.div>
     )
 }

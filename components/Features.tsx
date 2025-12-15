@@ -1,6 +1,9 @@
 
+"use client"
+
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Building2, Calculator, FileText, PieChart } from "lucide-react"
+import { motion } from "framer-motion"
 
 export default function Features() {
     const features = [
@@ -26,9 +29,35 @@ export default function Features() {
         },
     ]
 
+    const containerVariants = {
+        hidden: { opacity: 0 },
+        visible: {
+            opacity: 1,
+            transition: {
+                staggerChildren: 0.2,
+            },
+        },
+    };
+
+    const itemVariants = {
+        hidden: { opacity: 0, y: 20 },
+        visible: {
+            opacity: 1,
+            y: 0,
+            transition: {
+                duration: 0.5,
+            },
+        },
+    };
+
     return (
         <section className="w-full py-12 md:py-24 lg:py-32 bg-white dark:bg-slate-950">
-            <div className="container px-4 md:px-6">
+            <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5 }}
+                className="container px-4 md:px-6"
+            >
                 <div className="flex flex-col items-center justify-center space-y-4 text-center">
                     <div className="space-y-2">
                         <h2 className="text-3xl font-bold tracking-tighter md:text-4xl text-primary">Our Core Services</h2>
@@ -37,20 +66,27 @@ export default function Features() {
                         </p>
                     </div>
                 </div>
-                <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 py-12 md:grid-cols-2 lg:grid-cols-4">
+                <motion.div
+                    variants={containerVariants}
+                    initial="hidden"
+                    animate="visible"
+                    className="mx-auto grid max-w-5xl grid-cols-1 gap-6 py-12 md:grid-cols-2 lg:grid-cols-4"
+                >
                     {features.map((feature, index) => (
-                        <Card key={index} className="transition-all hover:shadow-lg border-primary/20 hover:border-primary/50">
-                            <CardHeader>
-                                <feature.icon className="h-12 w-12 text-primary mb-2" />
-                                <CardTitle>{feature.title}</CardTitle>
-                            </CardHeader>
-                            <CardContent>
-                                <CardDescription>{feature.description}</CardDescription>
-                            </CardContent>
-                        </Card>
+                        <motion.div key={index} variants={itemVariants}>
+                            <Card className="transition-all hover:shadow-lg border-primary/20 hover:border-primary/50 h-full">
+                                <CardHeader>
+                                    <feature.icon className="h-12 w-12 text-primary mb-2" />
+                                    <CardTitle>{feature.title}</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>{feature.description}</CardDescription>
+                                </CardContent>
+                            </Card>
+                        </motion.div>
                     ))}
-                </div>
-            </div>
+                </motion.div>
+            </motion.div>
         </section>
     )
 }
