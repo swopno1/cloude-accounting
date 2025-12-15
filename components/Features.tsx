@@ -74,7 +74,7 @@ export default function Features() {
                 >
                     {features.map((feature, index) => (
                         <motion.div key={index} variants={itemVariants}>
-                            <Card className="transition-all hover:shadow-lg border-primary/20 hover:border-primary/50 h-full">
+                            <Card className="transition-all transform hover:shadow-lg hover:scale-105 border-primary/20 hover:border-primary/50 h-full">
                                 <CardHeader>
                                     <feature.icon className="h-12 w-12 text-primary mb-2" />
                                     <CardTitle>{feature.title}</CardTitle>

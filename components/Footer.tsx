@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
-            <Image src="/logo2.png" alt="AccountSyncSolutions Logo" width={150} height={40} />
+            <Image src="/logo2.png" alt="AccountSyncSolutions Logo" width={300} height={80} />
             <p className="text-sm text-muted-foreground">{siteConfig.description}</p>
             <div className="flex space-x-4">
               <Link
