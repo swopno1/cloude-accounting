@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { Facebook, Twitter, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import siteConfig from "@/lib/site.config.json";
@@ -10,8 +9,21 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4">
-            <Image src="/logo2.png" alt="AccountSyncSolutions Logo" width={300} height={80} />
-            <p className="text-sm text-muted-foreground">{siteConfig.description}</p>
+            <div className="w-[300px] h-[80px] overflow-hidden">
+              <Image
+                src="/logo2.png"
+                alt="AccountSyncSolutions Logo"
+                width={250}
+                height={60}
+                style={{
+                  transform: "translateX(-10%) translateY(-40%)",
+                  objectFit: "cover",
+                }}
+              />
+            </div>
+            <p className="text-sm text-muted-foreground">
+              {siteConfig.description}
+            </p>
             <div className="flex space-x-4">
               <Link
                 href={siteConfig.links.twitter}
