@@ -9,22 +9,28 @@
   },
   "team": [
     {
-      "name": "Shibley Rezwan",
-      "role": "Consultant @ AccountSync Solutions",
-      "bio": "Shibley brings strategic expertise in accounting solutions and financial consulting.",
-      "image": null
-    },
-    {
       "name": "Md. Koranaj Akanda",
       "role": "Consultant @ AccountSync Solutions",
       "bio": "Md. Koranaj specializes in comprehensive accounting systems and financial management.",
       "image": "/Md Koranaj Akanda.jpeg"
     },
     {
+      "name": "Shibley Rezwan",
+      "role": "Consultant @ AccountSync Solutions",
+      "bio": "Shibley brings strategic expertise in accounting solutions and financial consulting.",
+      "image": null
+    },
+    {
       "name": "Bipu Hossain",
       "role": "Consultant @ AccountSync Solutions",
       "bio": "Bipu has extensive experience in accounting operations and client success.",
       "image": "/Bipu Hossain.jpeg"
+    },
+    {
+      "name": "SM Taifuz Zaman",
+      "role": "Advisor @ AccountSync Solutions",
+      "bio": "SM Taifuz offers valuable insights and guidance in financial strategies and accounting practices.",
+      "image": "/SM Taifuz Zaman.png"
     }
   ]
 }
